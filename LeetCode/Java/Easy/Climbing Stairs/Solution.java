@@ -1,6 +1,6 @@
 class Solution {
 
-    int t=
+    int t[]=
     public int climbStairs(int n) {
 
         if(n<=2){
