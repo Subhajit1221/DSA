@@ -6,7 +6,7 @@ class Solution {
         }
 
 
-        return 1+climbStairs(n-1);
+        return climbStairs(n-1)+climbStairs(n-2);
         
     }
 }
