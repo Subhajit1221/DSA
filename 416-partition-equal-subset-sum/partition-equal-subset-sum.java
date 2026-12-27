@@ -12,7 +12,7 @@ class Solution {
         return false;
       }
 
-      t= new Boolean[nums.length+1][target+1];
+      t= new Boolean[nums.length+1][target/2+1];
 
       return cP(nums,nums.length,target/2);
 
