@@ -10,9 +10,9 @@ class Solution {
             sum=sum+stones[i];
         }
 
-        t=new Boolean[stones.length+1][sum+1];
+        t=new Boolean[stones.length+1][sum/2+1];
 
-        fn(stones,sum);
+        fn(stones,sum/2);
         
         int mini=Integer.MAX_VALUE;
 
